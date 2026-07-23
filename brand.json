@@ -1,0 +1,8 @@
+{
+  "--accent": "#DC2626",
+  "--accent-dark": "#B91C1C",
+  "--accent-darker": "#991B1B",
+  "--accent-soft": "#FEE2E2",
+  "--accent-softer": "#FEF2F2",
+  "--accent-glow": "rgba(220,38,38,.35)"
+}
